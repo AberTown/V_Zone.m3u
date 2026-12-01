@@ -12,3 +12,668 @@
 🇫🇷 
 🇮🇸
 🇫🇮
+#EXTM3U
+#EXTINF:-1 tvg-id="Movistar Plus" tvg-name="Movistar Plus" group-title="Movistar Deportes Fairplay" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/MPLUS" catchup-type="default" catchup-source="https://stoverhcsmno-wp0.cdn.telefonica.com/5240/vxfmt=dp/playlist.m3u8?device_profile=HLS_TV_FAIRPLAY&start_time={utc:Y-m-dTH:M:S}Z&end_time={utcend:Y-m-dTH:M:S}Z" catchup-days="62", Movistar Plus
+#KODIPROP:inputstream.adaptive.license_type=fairplay
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPad16,3; CPU OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 Tropicana_NJ/5.7.1
+#KODIPROP:inputstream.adaptive.license_key={"201af565217f49dda34ddff38deae4f5":"9f3003740ad1ac2969346679a0a70906"}
+http://mplus-hlsfp-movistarplus.emisiondof6.com/index01.m3u8
+#EXTINF:-1 tvg-id="M+ Vamos" tvg-name="M+ Vamos" group-title="Movistar Deportes Fairplay" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/VAMOSD" catchup-type="default" catchup-source="https://stoverhcsmno-wp0.cdn.telefonica.com/4767/vxfmt=dp/playlist.m3u8?device_profile=HLS_TV_FAIRPLAY&start_time={utc:Y-m-dTH:M:S}Z&end_time={utcend:Y-m-dTH:M:S}Z" catchup-days="62", M+ Vamos
+#KODIPROP:inputstream.adaptive.license_type=fairplay
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPad16,3; CPU OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 Tropicana_NJ/5.7.1
+#KODIPROP:inputstream.adaptive.license_key={"ac7c72c6b8cc4609a9d87d651bfa0d79":"335d536f2e75c6c90bc86f46615188e8"}
+http://vamos-hlsfp-movistarplus.emisiondof6.com/index01.m3u8
+#EXTINF:-1 tvg-id="M+ Vamos 2" tvg-name="M+ Vamos 2" group-title="Movistar Deportes Fairplay" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/VAM2SD" catchup-type="default" catchup-source="https://stover-wp0.cdn.telefonica.com/5490/vxfmt=dp/playlist.m3u8?device_profile=HLS_TV_FAIRPLAY&start_time={utc:Y-m-dTH:M:S}Z&end_time={utcend:Y-m-dTH:M:S}Z" catchup-days="62", M+ Vamos 2
+#KODIPROP:inputstream.adaptive.license_type=fairplay
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPad16,3; CPU OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 Tropicana_NJ/5.7.1
+#KODIPROP:inputstream.adaptive.license_key={"7081cff7b7d24874a73335c5cab86005":"eb45a37895c575f97cd92db9192bcd3a"}
+http://m2vamo-hlsfp-movistarplus.emisiondof6.com/index01.m3u8
+#EXTINF:-1 tvg-id="M+ Vamos 3" tvg-name="M+ Vamos 3" group-title="Movistar Deportes Fairplay" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/MELLAV" catchup-type="default" catchup-source="https://stoverhcsmno-wp0.cdn.telefonica.com/5093/vxfmt=dp/playlist.m3u8?device_profile=HLS_TV_FAIRPLAY&start_time={utc:Y-m-dTH:M:S}Z&end_time={utcend:Y-m-dTH:M:S}Z" catchup-days="62", M+ Vamos 3
+#KODIPROP:inputstream.adaptive.license_type=fairplay
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPad16,3; CPU OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 Tropicana_NJ/5.7.1
+#KODIPROP:inputstream.adaptive.license_key={"efedd22a70814d359e133ec080664545":"ffdee838a41a3023c0eb0e5632a1fc15"}
+http://m3vamo-hlsfp-movistarplus.emisiondof6.com/index01.m3u8
+#EXTINF:-1 tvg-id="Primera Federación" tvg-name="Primera Federación" group-title="Movistar Deportes Fairplay" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/MCOPA" catchup-type="default" catchup-source="https://stoverhcsmno-wp0.cdn.telefonica.com/5355/vxfmt=dp/playlist.m3u8?device_profile=HLS_TV_FAIRPLAY&start_time={utc:Y-m-dTH:M:S}Z&end_time={utcend:Y-m-dTH:M:S}Z" catchup-days="62", Primera Federación
+#KODIPROP:inputstream.adaptive.license_type=fairplay
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPad16,3; CPU OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 Tropicana_NJ/5.7.1
+#KODIPROP:inputstream.adaptive.license_key={"930ef60a5d5a43f684b03795bfa284fc":"620af8c4216adffe4920d9c076fa3fef"}
+http://01coparey-hlsfp-movistarplus.emisiondof6.com/index01.m3u8
+#EXTINF:-1 tvg-id="M+ LALIGA" tvg-name="M+ LALIGA" group-title="Movistar Deportes Fairplay" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/MLIGA" catchup-type="default" catchup-source="https://stoverhcsmno-wp0.cdn.telefonica.com/4882/vxfmt=dp/playlist.m3u8?device_profile=HLS_TV_FAIRPLAY&start_time={utc:Y-m-dTH:M:S}Z&end_time={utcend:Y-m-dTH:M:S}Z" catchup-days="62",M+ LALIGA
+#KODIPROP:inputstream.adaptive.license_type=fairplay
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPad16,3; CPU OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 Tropicana_NJ/5.7.1
+#KODIPROP:inputstream.adaptive.license_key={"af0452e5291446c590c39c6a7e281bd9":"7085691baed21a2c7de3db731f5b4157"}
+http://mlaliga-hlsfp-movistarplus.emisiondof6.com/index01.m3u8
+#EXTINF:-1 tvg-id="M+ LALIGA" tvg-name="M+ LALIGA" group-title="Movistar Deportes Fairplay" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/MLIGA",M+ LALIGA opcion 2
+#KODIPROP:inputstream.adaptive.license_type=fairplay
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPad16,3; CPU OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 Tropicana_NJ/5.7.1
+#KODIPROP:inputstream.adaptive.license_key={"af0452e5291446c590c39c6a7e281bd9":"7085691baed21a2c7de3db731f5b4157"}
+http://mlaliga-hlsfp-movistarplus.emisiondof6.com/index02.m3u8
+#EXTINF:-1 tvg-id="DAZN LaLiga" tvg-name="DAZN LaLiga" group-title="Movistar Deportes Fairplay" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/DAZNLI" catchup-type="default" catchup-source="https://stover-wp0.cdn.telefonica.com/5119/vxfmt=dp/playlist.m3u8?device_profile=HLS_TV_FAIRPLAY&start_time={utc:Y-m-dTH:M:S}Z&end_time={utcend:Y-m-dTH:M:S}Z" catchup-days="62",DAZN LaLiga
+#KODIPROP:inputstream.adaptive.license_type=fairplay
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPad16,3; CPU OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 Tropicana_NJ/5.7.1
+#KODIPROP:inputstream.adaptive.license_key={"4e5ed6aa93d94770aa2c69685641fba7":"1775f3940b14a906d519feaac3db61cc"}
+http://01ligdazn-hlsfp-movistarplus.emisiondof6.com/index01.m3u8
+#EXTINF:-1 tvg-id="DAZN LaLiga" tvg-name="DAZN LaLiga" group-title="Movistar Deportes Fairplay" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/DAZNLI",DAZN LaLiga opcion 2
+#KODIPROP:inputstream.adaptive.license_type=fairplay
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPad16,3; CPU OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 Tropicana_NJ/5.7.1
+#KODIPROP:inputstream.adaptive.license_key={"4e5ed6aa93d94770aa2c69685641fba7":"1775f3940b14a906d519feaac3db61cc"}
+http://01ligdazn-hlsfp-movistarplus.emisiondof6.com/index02.m3u8
+#EXTINF:-1 tvg-id="LALIGA TV HYPERMOTION" tvg-name="LALIGA TV HYPERMOTION" group-title="Movistar Deportes Fairplay" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/MLIGS" catchup-type="default" catchup-source="https://stover-wp0.cdn.telefonica.com/5124/vxfmt=dp/playlist.m3u8?device_profile=HLS_TV_FAIRPLAY&start_time={utc:Y-m-dTH:M:S}Z&end_time={utcend:Y-m-dTH:M:S}Z" catchup-days="62", LALIGA TV HYPERMOTION
+#KODIPROP:inputstream.adaptive.license_type=fairplay
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPad16,3; CPU OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 Tropicana_NJ/5.7.1
+#KODIPROP:inputstream.adaptive.license_key={"408b5ff53fc642dfa157d890a199cb9d":"c20c1d8f3c6980f73c8700f8b9d7b94e"}
+http://msegdiv-hlsfp-movistarplus.emisiondof6.com/index01.m3u8
+#EXTINF:-1 tvg-id="M+ LALIGA 2" tvg-name=M+ LALIGA 2" group-title="Movistar Deportes Fairplay" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/MLIG1" catchup-type="default" catchup-source="https://stoverhcsmno-wp0.cdn.telefonica.com/5474/vxfmt=dp/playlist.m3u8?device_profile=HLS_TV_FAIRPLAY&start_time={utc:Y-m-dTH:M:S}Z&end_time={utcend:Y-m-dTH:M:S}Z" catchup-days="62", M+ LALIGA 2
+#KODIPROP:inputstream.adaptive.license_type=fairplay
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPad16,3; CPU OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 Tropicana_NJ/5.7.1
+#KODIPROP:inputstream.adaptive.license_key={"3f8b74cd868f47869c741c143486bf48":"4a081a3abd43dbdca5c3745b7524ceab"}
+http://2liga-hlsfp-movistarplus.emisiondof6.com/index01.m3u8
+#EXTINF:-1 tvg-id="DAZN LaLiga 2" tvg-name="DAZN LaLiga 2" group-title="Movistar Deportes Fairplay" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/DAZNL2" catchup-type="default" catchup-source="https://stover-wp0.cdn.telefonica.com/5120/vxfmt=dp/playlist.m3u8?device_profile=HLS_TV_FAIRPLAY&start_time={utc:Y-m-dTH:M:S}Z&end_time={utcend:Y-m-dTH:M:S}Z" catchup-days="62",DAZN LaLiga 2
+#KODIPROP:inputstream.adaptive.license_type=fairplay
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPad16,3; CPU OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 Tropicana_NJ/5.7.1
+#KODIPROP:inputstream.adaptive.license_key={"70ddabd830994c619130e8c9faf50151":"ebc666558fbd47f7a9cca8e965650705"}
+http://02ligdazn-hlsfp-movistarplus.emisiondof6.com/index01.m3u8
+#EXTINF:-1 tvg-id="LALIGA TV HYPERMOTION 2" tvg-name="LALIGA TV HYPERMOTION 2" group-title="Movistar Deportes Fairplay" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/MLIGS2" catchup-type="default" catchup-source="https://stover-wp0.cdn.telefonica.com/5127/vxfmt=dp/playlist.m3u8?device_profile=HLS_TV_FAIRPLAY&start_time={utc:Y-m-dTH:M:S}Z&end_time={utcend:Y-m-dTH:M:S}Z" catchup-days="62", LALIGA TV HYPERMOTION 2
+#KODIPROP:inputstream.adaptive.license_type=fairplay
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPad16,3; CPU OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 Tropicana_NJ/5.7.1
+#KODIPROP:inputstream.adaptive.license_key={"9c102a4038f94f7184f090f9a83d0c60":"5fd3578414102bda57584041c0c0f948"}
+http://2segdiv-hlsfp-movistarplus.emisiondof6.com/index01.m3u8
+#EXTINF:-1 tvg-id="M+ Liga de Campeones" tvg-name="M+ Liga de Campeones" group-title="Movistar Deportes Fairplay" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/CHAPIO" catchup-type="default" catchup-source="https://stoverhcsmno-wp0.cdn.telefonica.com/4594/vxfmt=dp/playlist.m3u8?device_profile=HLS_TV_FAIRPLAY&start_time={utc:Y-m-dTH:M:S}Z&end_time={utcend:Y-m-dTH:M:S}Z" catchup-days="62", M+ Liga de Campeones
+#KODIPROP:inputstream.adaptive.license_type=fairplay
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPad16,3; CPU OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 Tropicana_NJ/5.7.1
+#KODIPROP:inputstream.adaptive.license_key={"28bec4e5d604454f9490328209c9d04b":"fda1e5936f0ed48b6aba0566008b93bb"}
+http://mligacampeones-hlsfp-movistarplus.emisiondof6.com/index01.m3u8
+#EXTINF:-1 tvg-id="M+ Liga de Campeones 2" tvg-name="M+ Liga de Campeones 2" group-title="Movistar Deportes Fairplay" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/CHAP1" catchup-type="default" catchup-source="https://stoverhcsmno-wp0.cdn.telefonica.com/4581/vxfmt=dp/playlist.m3u8?device_profile=HLS_TV_FAIRPLAY&start_time={utc:Y-m-dTH:M:S}Z&end_time={utcend:Y-m-dTH:M:S}Z" catchup-days="62", M+ Liga de Campeones 2
+#KODIPROP:inputstream.adaptive.license_type=fairplay
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPad16,3; CPU OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 Tropicana_NJ/5.7.1
+#KODIPROP:inputstream.adaptive.license_key={"fa63d9f5786a413b80e9ca5573c55cca":"eca32f85e10508d2f70e84ee6a5ca91b"}
+http://02campeones-hlsfp-movistarplus.emisiondof6.com/index01.m3u8
+#EXTINF:-1 tvg-id="M+ Liga de Campeones  3" tvg-name="M+ Liga de Campeones  3" group-title="Movistar Deportes Fairplay" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/CHAP2" catchup-type="default" catchup-source="https://stoverhcsmno-wp0.cdn.telefonica.com/4564/vxfmt=dp/playlist.m3u8?device_profile=HLS_TV_FAIRPLAY&start_time={utc:Y-m-dTH:M:S}Z&end_time={utcend:Y-m-dTH:M:S}Z" catchup-days="62", M+ Liga de Campeones  3
+#KODIPROP:inputstream.adaptive.license_type=fairplay
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPad16,3; CPU OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 Tropicana_NJ/5.7.1
+#KODIPROP:inputstream.adaptive.license_key={"9a19651c05144d7187724a7b3186594e":"60b72b5a9e2c946f7c4406769331eaac"}
+http://03campeones-hlsfp-movistarplus.emisiondof6.com/index01.m3u8
+#EXTINF:-1 tvg-id="M+ Deportes" tvg-name="M+ Deportes" group-title="Movistar Deportes Fairplay" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/CPDEP" catchup-type="default" catchup-source="https://stover-wp0.cdn.telefonica.com/4592/vxfmt=dp/playlist.m3u8?device_profile=HLS_TV_FAIRPLAY&start_time={utc:Y-m-dTH:M:S}Z&end_time={utcend:Y-m-dTH:M:S}Z" catchup-days="62", M+ Deportes
+#KODIPROP:inputstream.adaptive.license_type=fairplay
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPad16,3; CPU OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 Tropicana_NJ/5.7.1
+#KODIPROP:inputstream.adaptive.license_key={"419d9d819d6c4d2590b308dbcacd5d2d":"fcb4675d25ea0279efea09df21af12a8"}
+http://mdeportes-hlsfp-movistarplus.emisiondof6.com/index01.m3u8
+#EXTINF:-1 tvg-id="M+ Deportes 2" tvg-name="M+ Deportes 2" group-title="Movistar Deportes Fairplay" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/ARTHUR" catchup-type="default" catchup-source="https://stoverhcsmno-wp0.cdn.telefonica.com/4585/vxfmt=dp/playlist.m3u8?device_profile=HLS_TV_FAIRPLAY&start_time={utc:Y-m-dTH:M:S}Z&end_time={utcend:Y-m-dTH:M:S}Z" catchup-days="62", M+ Deportes 2
+#KODIPROP:inputstream.adaptive.license_type=fairplay
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPad16,3; CPU OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 Tropicana_NJ/5.7.1
+#KODIPROP:inputstream.adaptive.license_key={"4b17cd6044e0407a8b6e699a151c9c16":"0d30b74f54a80dfac2f9fdfefe8c737c"}
+http://2multidep-hlsfp-movistarplus.emisiondof6.com/index01.m3u8
+#EXTINF:-1 tvg-id="M+ Deportes 3" tvg-name="M+ Deportes 3" group-title="Movistar Deportes Fairplay" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/USOP2" catchup-type="default" catchup-source="https://stover-wp0.cdn.telefonica.com/4556/vxfmt=dp/playlist.m3u8?device_profile=HLS_TV_FAIRPLAY&start_time={utc:Y-m-dTH:M:S}Z&end_time={utcend:Y-m-dTH:M:S}Z" catchup-days="62", M+ Deportes 3
+#KODIPROP:inputstream.adaptive.license_type=fairplay
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPad16,3; CPU OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 Tropicana_NJ/5.7.1
+#KODIPROP:inputstream.adaptive.license_key={"c534751957294811b8fab0a359a9064f":"efed281325664d0ab9be0b0ab1694468"}
+http://3multidep-hlsfp-movistarplus.emisiondof6.com/index01.m3u8
+#EXTINF:-1 tvg-id="M+ Baloncesto" tvg-name="M+ Baloncesto" group-title="Movistar Deportes Fairplay" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/MBALCT" catchup-type="default" catchup-source="https://stover-wp0.cdn.telefonica.com/5536/vxfmt=dp/playlist.m3u8?device_profile=HLS_TV_FAIRPLAY&start_time={utc:Y-m-dTH:M:S}Z&end_time={utcend:Y-m-dTH:M:S}Z" catchup-days="62", M+ Baloncesto
+#KODIPROP:inputstream.adaptive.license_type=fairplay
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPad16,3; CPU OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 Tropicana_NJ/5.7.1
+#KODIPROP:inputstream.adaptive.license_key={"4d461965a36a49319c279a92c495f5ec":"d077d064b7c4b8b14935308ce4aaeb06"}
+http://1mbasket-hlsfp-movistarplus.emisiondof6.com/index01.m3u8
+#EXTINF:-1 tvg-id="M+ Baloncesto 2" tvg-name="M+ Baloncesto 2" group-title="Movistar Deportes Fairplay" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/MBALC2" catchup-type="default" catchup-source="https://stover-wp0.cdn.telefonica.com/5539/vxfmt=dp/playlist.m3u8?device_profile=HLS_TV_FAIRPLAY&start_time={utc:Y-m-dTH:M:S}Z&end_time={utcend:Y-m-dTH:M:S}Z" catchup-days="62", M+ Baloncesto 2
+#KODIPROP:inputstream.adaptive.license_type=fairplay
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPad16,3; CPU OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 Tropicana_NJ/5.7.1
+#KODIPROP:inputstream.adaptive.license_key={"a99f9520d0f84d46900f387723aed276":"de1a70e6450932db82d236691394feb4"}
+http://2mbasket-hlsfp-movistarplus.emisiondof6.com/index01.m3u8
+#EXTINF:-1 tvg-id="M+ Golf" tvg-name="M+ Golf" group-title="Movistar Deportes Fairplay" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/GOLF%2B" catchup-type="default" catchup-source="https://stover-wp0.cdn.telefonica.com/4584/vxfmt=dp/playlist.m3u8?device_profile=HLS_TV_FAIRPLAY&start_time={utc:Y-m-dTH:M:S}Z&end_time={utcend:Y-m-dTH:M:S}Z" catchup-days="62", M+ Golf
+#KODIPROP:inputstream.adaptive.license_type=fairplay
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPad16,3; CPU OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 Tropicana_NJ/5.7.1
+#KODIPROP:inputstream.adaptive.license_key={"3550d6e850fb4567baa88cc8a5649435":"5489a51820fa2d896fc2d6a412f96e99"}
+http://mgolf-hlsfp-movistarplus.emisiondof6.com/index01.m3u8
+#EXTINF:-1 tvg-id="M+ Golf 2" tvg-name="M+ Golf 2" group-title="Movistar Deportes Fairplay" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/GOLF2" catchup-type="default" catchup-source="https://stover-wp0.cdn.telefonica.com/5196/vxfmt=dp/playlist.m3u8?device_profile=HLS_TV_FAIRPLAY&start_time={utc:Y-m-dTH:M:S}Z&end_time={utcend:Y-m-dTH:M:S}Z" catchup-days="62", M+ Golf 2
+#KODIPROP:inputstream.adaptive.license_type=fairplay
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPad16,3; CPU OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 Tropicana_NJ/5.7.1
+#KODIPROP:inputstream.adaptive.license_key={"1c02db701fd946d5827457c3ea9ac668":"6ee92f24784b959d742dd229abb2415a"}
+http://2golf-hlsfp-movistarplus.emisiondof6.com/index01.m3u8
+#EXTINF:-1 tvg-id="DAZN F1" tvg-name="DAZN F1" group-title="Movistar Deportes Fairplay" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/MVF1" catchup-type="default" catchup-source="https://stover-wp0.cdn.telefonica.com/4608/vxfmt=dp/playlist.m3u8?device_profile=HLS_TV_FAIRPLAY&start_time={utc:Y-m-dTH:M:S}Z&end_time={utcend:Y-m-dTH:M:S}Z" catchup-days="62", DAZN F1
+#KODIPROP:inputstream.adaptive.license_type=fairplay
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPad16,3; CPU OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 Tropicana_NJ/5.7.1
+#KODIPROP:inputstream.adaptive.license_key={"8231b6cfceb448198bafc5c45ea4b4f6":"bbe173c2fc577f8644d9f5e2b9107675"}
+http://formula1-hlsfp-movistarplus.emisiondof6.com/index01.m3u8
+#EXTINF:-1 tvg-id="DAZN MotoGP" tvg-name="DAZN MotoGP" group-title="Movistar Deportes Fairplay" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/DAZMOT" catchup-type="default" catchup-source="https://stover-wp0.cdn.telefonica.com/5523/vxfmt=dp/playlist.m3u8?device_profile=HLS_TV_FAIRPLAY&start_time={utc:Y-m-dTH:M:S}Z&end_time={utcend:Y-m-dTH:M:S}Z" catchup-days="62", DAZN MotoGP
+#KODIPROP:inputstream.adaptive.license_type=fairplay
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPad16,3; CPU OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 Tropicana_NJ/5.7.1
+#KODIPROP:inputstream.adaptive.license_key={"7bf499c4ec27471eb2335262c515dbba":"9cee3c32615e6f598eb235e036fd598b"}
+http://1motodazn-hlsfp-movistarplus.emisiondof6.com/index01.m3u8
+#EXTINF:-1 tvg-id="DAZN 1" tvg-name="DAZN 1" group-title="Movistar Deportes Fairplay" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/M1SD" catchup-type="default" catchup-source="https://stover-wp0.cdn.telefonica.com/4949/vxfmt=dp/playlist.m3u8?device_profile=HLS_TV_FAIRPLAY&start_time={utc:Y-m-dTH:M:S}Z&end_time={utcend:Y-m-dTH:M:S}Z" catchup-days="62", DAZN 1
+#KODIPROP:inputstream.adaptive.license_type=fairplay
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPad16,3; CPU OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 Tropicana_NJ/5.7.1
+#KODIPROP:inputstream.adaptive.license_key={"4db3c6738c6247c0942c13387422450e":"20f38a6956f0099b3cb050bda0b9feea"}
+http://01dazn-hlsfp-movistarplus.emisiondof6.com/index01.m3u8
+#EXTINF:-1 tvg-id="DAZN 2" tvg-name="DAZN 2" group-title="Movistar Deportes Fairplay" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/M2SD" catchup-type="default" catchup-source="https://stover-wp0.cdn.telefonica.com/4950/vxfmt=dp/playlist.m3u8?device_profile=HLS_TV_FAIRPLAY&start_time={utc:Y-m-dTH:M:S}Z&end_time={utcend:Y-m-dTH:M:S}Z" catchup-days="62", DAZN 2
+#KODIPROP:inputstream.adaptive.license_type=fairplay
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPad16,3; CPU OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 Tropicana_NJ/5.7.1
+#KODIPROP:inputstream.adaptive.license_key={"192a2d48170f4b4a81e2b1eec7638af5":"6c3530a52fe9a8eea9af93ffd183272c"}
+http://02dazn-hlsfp-movistarplus.emisiondof6.com/index01.m3u8
+#EXTINF:-1 tvg-id="DAZN Baloncesto" tvg-name="DAZN Baloncesto" group-title="Movistar Deportes Fairplay" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/DAZBA" catchup-type="default" catchup-source="https://stover-wp0.cdn.telefonica.com/5499/vxfmt=dp/playlist.m3u8?device_profile=HLS_TV_FAIRPLAY&start_time={utc:Y-m-dTH:M:S}Z&end_time={utcend:Y-m-dTH:M:S}Z" catchup-days="62", DAZN Baloncesto
+#KODIPROP:inputstream.adaptive.license_type=fairplay
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPad16,3; CPU OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 Tropicana_NJ/5.7.1
+#KODIPROP:inputstream.adaptive.license_key={"71ed6622c2664c3d8beeb78f64a86a45":"892f9253646b13589291585107902480"}
+http://1basketdazn-hlsfp-movistarplus.emisiondof6.com/index01.m3u8
+#EXTINF:-1 tvg-id="DAZN Baloncesto 2" tvg-name="DAZN Baloncesto 2" group-title="Movistar Deportes Fairplay" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/DAZB2" catchup-type="default" catchup-source="https://stoverhcsmno-wp0.cdn.telefonica.com/5503/vxfmt=dp/playlist.m3u8?device_profile=HLS_TV_FAIRPLAY&start_time={utc:Y-m-dTH:M:S}Z&end_time={utcend:Y-m-dTH:M:S}Z" catchup-days="62", DAZN Baloncesto 2
+#KODIPROP:inputstream.adaptive.license_type=fairplay
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPad16,3; CPU OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 Tropicana_NJ/5.7.1
+#KODIPROP:inputstream.adaptive.license_key={"25142348c39141efae65f1a1e82e668b":"967a75877cffb09e77912d6a0e5cca1f"}
+http://2basketdazn-hlsfp-movistarplus.emisiondof6.com/index01.m3u8
+#EXTINF:-1 tvg-id="DAZN Baloncesto 3" tvg-name="DAZN Baloncesto 3" group-title="Movistar Deportes Fairplay" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/DAZB3" catchup-type="default" catchup-source="https://stover-wp0.cdn.telefonica.com/5506/vxfmt=dp/playlist.m3u8?device_profile=HLS_TV_FAIRPLAY&start_time={utc:Y-m-dTH:M:S}Z&end_time={utcend:Y-m-dTH:M:S}Z" catchup-days="62", DAZN Baloncesto 3
+#KODIPROP:inputstream.adaptive.license_type=fairplay
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPad16,3; CPU OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 Tropicana_NJ/5.7.1
+#KODIPROP:inputstream.adaptive.license_key={"0373cc44ee6b423b87c5399838969537":"325f9347e0fe80ca01831fff0e4fa256"}
+http://3basketdazn-hlsfp-movistarplus.emisiondof6.com/index01.m3u8
+#EXTINF:-1 tvg-id="Eurosport 1" tvg-name="Eurosport 1" group-title="Movistar Deportes Fairplay" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/ESP" catchup-type="default" catchup-source="https://stover-wp0.cdn.telefonica.com/4605/vxfmt=dp/playlist.m3u8?device_profile=HLS_TV_FAIRPLAY&start_time={utc:Y-m-dTH:M:S}Z&end_time={utcend:Y-m-dTH:M:S}Z" catchup-days="62", Eurosport 1
+#KODIPROP:inputstream.adaptive.license_type=fairplay
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPad16,3; CPU OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 Tropicana_NJ/5.7.1
+#KODIPROP:inputstream.adaptive.license_key={"89e5381f642c48518eb73948f1062b07":"506e82bc33071597a9c8109cd2bc3e04"}
+http://eurosport1-hlsfp-movistarplus.emisiondof6.com/index01.m3u8
+#EXTINF:-1 tvg-id="Eurosport 2" tvg-name="Eurosport 2" group-title="Movistar Deportes Fairplay" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/ESP2" catchup-type="default" catchup-source="https://stoverhcsmno-wp0.cdn.telefonica.com/4580/vxfmt=dp/playlist.m3u8?device_profile=HLS_TV_FAIRPLAY&start_time={utc:Y-m-dTH:M:S}Z&end_time={utcend:Y-m-dTH:M:S}Z" catchup-days="62", Eurosport 2
+#KODIPROP:inputstream.adaptive.license_type=fairplay
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPad16,3; CPU OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 Tropicana_NJ/5.7.1
+#KODIPROP:inputstream.adaptive.license_key={"658db989f6bd4579a39fc42b0fc76757":"b9bdc8cb6c1787287cee3c31b25e3b05"}
+http://eurosport2-hlsfp-movistarplus.emisiondof6.com/index01.m3u8
+#EXTINF:-1 tvg-id="GOL" tvg-name="GOL" group-title="Movistar Deportes Fairplay" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/GOL", GOL
+#KODIPROP:inputstream.adaptive.license_type=fairplay
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPad16,3; CPU OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 Tropicana_NJ/5.7.1
+#KODIPROP:inputstream.adaptive.license_key={"8eaade1d69dc4196b9582636b0159ea5":"f806ef2d862d0b5f2cd53a679e05830b"}
+http://goltv-hlsfp-movistarplus.emisiondof6.com/index01.m3u8
+#EXTINF:-1 tvg-id="Teledeporte" tvg-name="Teledeporte" group-title="Movistar Deportes Fairplay" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/TDEP", Teledeporte
+#KODIPROP:inputstream.adaptive.license_type=fairplay
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPad16,3; CPU OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 Tropicana_NJ/5.7.1
+#KODIPROP:inputstream.adaptive.license_key={"dc645773e95c4a019ba4ec3ef6c5f3a7":"15c002eed8e861d8172d409dae7b86fc"}
+http://teledeporte-hlsfp-movistarplus.emisiondof6.com/index01.m3u8
+#EXTINF:-1 tvg-id="Real Madrid TV" tvg-name="Real Madrid TV" group-title="Movistar Deportes Fairplay" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/REALM", Real Madrid TV
+#KODIPROP:inputstream.adaptive.license_type=fairplay
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPad16,3; CPU OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 Tropicana_NJ/5.7.1
+#KODIPROP:inputstream.adaptive.license_key={"8660a991b03946649b102fc8c4f69249":"b6231cdadf5eeaf03c5c92d46029db6b"}
+http://realmadrid-hlsfp-movistarplus.emisiondof6.com/index01.m3u8
+#EXTINF:-1 tvg-id="M+ LALIGA 3" tvg-name="M+ LALIGA 3" group-title="Movistar Deportes Fairplay" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/MLIG2", M+ LALIGA 3
+#KODIPROP:inputstream.adaptive.license_type=fairplay
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPad16,3; CPU OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 Tropicana_NJ/5.7.1
+#KODIPROP:inputstream.adaptive.license_key={"2c0d2ff0866f45e5a4908a5f7907778b":"527a992938ebaba6524ae95cb5fe3f34"}
+http://3liga-hlsfp-movistarplus.emisiondof6.com/index01.m3u8
+#EXTINF:-1 tvg-id="M+ LALIGA 4" tvg-name="M+ LALIGA 4" group-title="Movistar Deportes Fairplay" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/MLIG3", M+ LALIGA 4
+#KODIPROP:inputstream.adaptive.license_type=fairplay
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPad16,3; CPU OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 Tropicana_NJ/5.7.1
+#KODIPROP:inputstream.adaptive.license_key={"0e24e8d4318d40aaa4589d96de868ef9":"e401789a56a7dc14784380eed4160234"}
+http://4liga-hlsfp-movistarplus.emisiondof6.com/index01.m3u8
+#EXTINF:-1 tvg-id="DAZN MUNDIAL 4" tvg-name="DAZN MUNDIAL 4" group-title="Movistar Deportes Fairplay" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/DAZNL4",DAZN LaLiga 4
+#KODIPROP:inputstream.adaptive.license_type=fairplay
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPad16,3; CPU OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 Tropicana_NJ/5.7.1
+#KODIPROP:inputstream.adaptive.license_key={"902dee7944044a4dbed3064462d18a49":"0fa67e37c2e14c93b6fdf007ab458cd3"}
+http://04daznliga-hlsfp-movistarplus.emisiondof6.com/index01.m3u8
+#EXTINF:-1 tvg-id="LALIGA TV HYPERMOTION 3" tvg-name="LALIGA TV HYPERMOTION 3" group-title="Movistar Deportes Fairplay" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/MLIGS3", LALIGA TV HYPERMOTION 3
+#KODIPROP:inputstream.adaptive.license_type=fairplay
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPad16,3; CPU OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 Tropicana_NJ/5.7.1
+#KODIPROP:inputstream.adaptive.license_key={"ebff39836758417aa1ba86326b39a259":"a4cbb11899804f3e0ca82249d0a96e29"}
+http://3segdiv-hlsfp-movistarplus.emisiondof6.com/index01.m3u8
+#EXTINF:-1 tvg-id="M+ Liga de Campeones  4" tvg-name="M+ Liga de Campeones  4" group-title="Movistar Deportes Fairplay" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/CHAP3", M+ Liga de Campeones  4
+#KODIPROP:inputstream.adaptive.license_type=fairplay
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPad16,3; CPU OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 Tropicana_NJ/5.7.1
+#KODIPROP:inputstream.adaptive.license_key={"ac165b16cace4fd3abd6a6ddef64b073":"cb297ab63bdcf573bab863737cf3f0da"}
+http://04campeones-hlsfp-movistarplus.emisiondof6.com/index01.m3u8
+#EXTINF:-1 tvg-id="M+ Liga de Campeones 5" tvg-name="M+ Liga de Campeones 5" group-title="Movistar Deportes Fairplay" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/CHAP4", M+ Liga de Campeones 5
+#KODIPROP:inputstream.adaptive.license_type=fairplay
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPad16,3; CPU OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 Tropicana_NJ/5.7.1
+#KODIPROP:inputstream.adaptive.license_key={"3591096088844eb785b0a229ea0b5fb0":"6b162b77077aa61e0dc50842c60adb67"}
+http://05campeones-hlsfp-movistarplus.emisiondof6.com/index01.m3u8
+#EXTINF:-1 tvg-id="M+ Deportes 4" tvg-name="M+ Deportes 4" group-title="Movistar Deportes Fairplay" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/USOP3", M+ Deportes 4
+#KODIPROP:inputstream.adaptive.license_type=fairplay
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPad16,3; CPU OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 Tropicana_NJ/5.7.1
+#KODIPROP:inputstream.adaptive.license_key={"748ba565f35a45b1ad1855708804a2d2":"afaee4f0205d6bc5823711c87bffa96f"}
+http://4multidep-hlsfp-movistarplus.emisiondof6.com/index01.m3u8
+#EXTINF:-1 tvg-id="M+ Deportes 5" tvg-name="M+ Deportes 5" group-title="Movistar Deportes Fairplay" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/USOP11", M+ Deportes 5
+#KODIPROP:inputstream.adaptive.license_type=fairplay
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPad16,3; CPU OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 Tropicana_NJ/5.7.1
+#KODIPROP:inputstream.adaptive.license_key={"6a2bb31cf447422ca124be05c6218fe9":"6c327f82a703576f156d52aaec23cb1a"}
+http://5multidep-hlsfp-movistarplus.emisiondof6.com/index01.m3u8
+#EXTINF:-1 tvg-id="M+ Deportes 6" tvg-name="M+ Deportes 6" group-title="Movistar Deportes Fairplay" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/MULTI8", M+ Deportes 6
+#KODIPROP:inputstream.adaptive.license_type=fairplay
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPad16,3; CPU OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 Tropicana_NJ/5.7.1
+#KODIPROP:inputstream.adaptive.license_key={"eab50813f64643c1a4892035dc7e6398":"4f9a05db91e71b505335012f7da8366d"}
+http://6multidep-hlsfp-movistarplus.emisiondof6.com/index01.m3u8
+#EXTINF:-1 tvg-id="M+ Deportes 7" tvg-name="M+ Deportes 7" group-title="Movistar Deportes Fairplay" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/MULTI6", M+ Deportes 7
+#KODIPROP:inputstream.adaptive.license_type=fairplay
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPad16,3; CPU OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 Tropicana_NJ/5.7.1
+#KODIPROP:inputstream.adaptive.license_key={"b9ba461c61684f5bb702e4054c39060f":"5d9f0e8434b8d6cf60fb25b3c8f844d2"}
+http://7multidep-hlsfp-movistarplus.emisiondof6.com/index01.m3u8
+#EXTINF:-1 tvg-id="M+ Deportes 8" tvg-name="M+ Deportes 8" group-title="Movistar Deportes Fairplay" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/MULTI9", M+ Deportes 8
+#KODIPROP:inputstream.adaptive.license_type=fairplay
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPad16,3; CPU OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 Tropicana_NJ/5.7.1
+#KODIPROP:inputstream.adaptive.license_key={"568af97b895242d5acd519ca9a8f7737":"a6851850788e0069601aff33d10447d9"}
+http://8multidep-hlsfp-movistarplus.emisiondof6.com/index01.m3u8
+#EXTINF:-1 tvg-id="DAZN 3" tvg-name="DAZN 3" group-title="Movistar Deportes Fairplay" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/DAZN3", DAZN 3
+#KODIPROP:inputstream.adaptive.license_type=fairplay
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPad16,3; CPU OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 Tropicana_NJ/5.7.1
+#KODIPROP:inputstream.adaptive.license_key={"a35322f0bf4444c38fb6b85d78fbf3b9":"3b2fcff5301d69e1a281d61582752409"}
+http://dazn3-hlsfp-movistarplus.emisiondof6.com/index01.m3u8
+#EXTINF:-1 tvg-id="DAZN 4" tvg-name="DAZN 4" group-title="Movistar Deportes Fairplay" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/DAZN4", DAZN 4
+#KODIPROP:inputstream.adaptive.license_type=fairplay
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPad16,3; CPU OS 18_3_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 Tropicana_NJ/5.7.1
+#KODIPROP:inputstream.adaptive.license_key={"c81e3280461145caa268ba0cf27eb6ca":"fbbf23690ce93da9ac55a0655680cb41"}
+http://dazn4-hlsfp-movistarplus.emisiondof6.com/index01.m3u8
+#EXTINF:-1 tvg-id="Movistar Plus" tvg-name="Movistar Plus" group-title="Movistar Deportes Playready" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/MPLUS", Movistar Plus.
+#KODIPROP:inputstream.adaptive.license_type=playready
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 7.0) AppleWebKit/537.36
+#KODIPROP:inputstream.adaptive.license_key=3bb209e9657e4c11bff0521c3c695e45:172842aefc77fc769372593f6d1be85b
+https://mplus-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+#EXTINF:-1 tvg-id="M+ Vamos" tvg-name="M+ Vamos" group-title="Movistar Deportes Playready" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/VAMOSD", M+ Vamos.
+#KODIPROP:inputstream.adaptive.license_type=playready
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 7.0) AppleWebKit/537.36
+#KODIPROP:inputstream.adaptive.license_key=7a82138ce7e5495093c93f15c824a9f4:792659a361f3ff14af569e19696c7770
+https://vamos-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+#EXTINF:-1 tvg-id="M+ Vamos 2" tvg-name="M+ Vamos 2" group-title="Movistar Deportes Playready" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/VAM2SD", M+ Vamos 2.
+#KODIPROP:inputstream.adaptive.license_type=playready
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 7.0) AppleWebKit/537.36
+#KODIPROP:inputstream.adaptive.license_key=8941608e17764410bd4ab0c5ba93d7e6:136a55356d07cdf3ecd874c4afd4d367
+https://m2vamo-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+#EXTINF:-1 tvg-id="M+ Vamos 3" tvg-name="M+ Vamos 3" group-title="Movistar Deportes Playready" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/MELLAV", M+ Vamos 3.
+#KODIPROP:inputstream.adaptive.license_type=playready
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 7.0) AppleWebKit/537.36
+#KODIPROP:inputstream.adaptive.license_key=dfad1dcc676a4e61a7b635ab491f5b97:81fccea0d43f20267fd1c4e0609ba956
+https://m3vamo-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+#EXTINF:-1 tvg-id="Primera Federación" tvg-name="Primera Federación" group-title="Movistar Deportes Playready" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/MCOPA", Primera Federación.
+#KODIPROP:inputstream.adaptive.license_type=playready
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 7.0) AppleWebKit/537.36
+#KODIPROP:inputstream.adaptive.license_key=cfbcf5072f054cac92b97c899fd8a7e8:a71f06b44caf7f5dc30b8d2a279b7b32
+https://01coparey-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+#EXTINF:-1 tvg-id="M+ LALIGA" tvg-name="M+ LALIGA" group-title="Movistar Deportes Playready" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/MLIGA" catchup-type="default" catchup-source="https://stover-wp0.cdn.telefonica.com/4882/vxfmt=dp/Manifest?device_profile=MSS_TV_PLAYREADY&start_time={utc:Y-m-dTH:M:S}Z&end_time={utcend:Y-m-dTH:M:S}Z" catchup-days="62",M+ LALIGA.
+#KODIPROP:inputstream.adaptive.license_type=playready
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 7.0) AppleWebKit/537.36
+#KODIPROP:inputstream.adaptive.license_key=3fb03257f34c4c69bc78b3048ff12871:3e271876d788c9b6e197db3457a845c9
+https://mlaliga-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+#EXTINF:-1 tvg-id="M+ LALIGA" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmos/MLIGA" group-title="Movistar Deportes Playready",M+ LALIGA. Opcion 2
+#KODIPROP:inputstream.adaptive.license_type=playready
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 7.0) AppleWebKit/537.36
+#KODIPROP:inputstream.adaptive.license_key=5202b8b80bd14b83aed390e158405a05:1a0ba78fb438b3669e66ef4f03522f7c
+https://skam-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+#EXTINF:-1 tvg-id="DAZN LaLiga" tvg-name="DAZN LaLiga" group-title="Movistar Deportes Playready" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/DAZNLI",DAZN LaLiga.
+#KODIPROP:inputstream.adaptive.license_type=playready
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 7.0) AppleWebKit/537.36
+#KODIPROP:inputstream.adaptive.license_key=3edf0437b71e4230ab1b85ba54b30e8e:2d3b517199256facb6762f960168ab7a
+https://01ligdazn-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+#EXTINF:-1 tvg-id="LALIGA TV HYPERMOTION" tvg-name="LALIGA TV HYPERMOTION" group-title="Movistar Deportes Playready" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/MLIGS", LALIGA TV HYPERMOTION.
+#KODIPROP:inputstream.adaptive.license_type=playready
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 7.0) AppleWebKit/537.36
+#KODIPROP:inputstream.adaptive.license_key=3e3ff720d859449b84b3d5059681dd29:0efa0702d68c7bffbd44a2c50ba5e69f
+https://msegdiv-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+#EXTINF:-1 tvg-id="M+ LALIGA 2" tvg-name="M+ LALIGA 2" group-title="Movistar Deportes Playready" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmos/MLIG1",M+ LALIGA 2.
+#KODIPROP:inputstream.adaptive.license_type=playready
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 7.0) AppleWebKit/537.36
+#KODIPROP:inputstream.adaptive.license_key=5ebeffe585b5413a8afe7d0aea8297c5:bf1430fd227252313f16e85cceafe7d0
+https://2liga-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+#EXTINF:-1 tvg-id="DAZN LaLiga 2" tvg-name="DAZN LaLiga 2" group-title="Movistar Deportes Playready" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/DAZNL2",DAZN LaLiga 2.
+#KODIPROP:inputstream.adaptive.license_type=playready
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 7.0) AppleWebKit/537.36
+#KODIPROP:inputstream.adaptive.license_key=30f80831898b4e01ba0213d40739483c:0909b2deec3713a7645d3c355911f6f2
+https://02ligdazn-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+#EXTINF:-1 tvg-id="LALIGA TV HYPERMOTION 2" tvg-name="LALIGA TV HYPERMOTION 2" group-title="Movistar Deportes Playready" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/MLIGS2", LALIGA TV HYPERMOTION 2.
+#KODIPROP:inputstream.adaptive.license_type=playready
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 7.0) AppleWebKit/537.36
+#KODIPROP:inputstream.adaptive.license_key=cc816b27370740b7a20055c0ba8650a0:42a5d71eed1d937df1b326898e773624
+https://2segdiv-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+#EXTINF:-1 tvg-id="M+ Liga de Campeones" tvg-name="M+ Liga de Campeones" group-title="Movistar Deportes Playready" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/CHAPIO", M+ Liga de Campeones.
+#KODIPROP:inputstream.adaptive.license_type=playready
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 7.0) AppleWebKit/537.36
+#KODIPROP:inputstream.adaptive.license_key=816b1ba2301c4da0a77661b3e7243b06:43ec0b92347737d046d8f84ba68c7820
+https://mligacampeones-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+#EXTINF:-1 tvg-id="M+ Liga de Campeones 2" tvg-name="M+ Liga de Campeones 2" group-title="Movistar Deportes Playready" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/CHAP1", M+ Liga de Campeones 2.
+#KODIPROP:inputstream.adaptive.license_type=playready
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 7.0) AppleWebKit/537.36
+#KODIPROP:inputstream.adaptive.license_key=ab07bda592dd4c4c86d4c5aaedaaed32:f9762f9a360de52deb4efa51ad0e2225
+https://02campeones-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+#EXTINF:-1 tvg-id="M+ Liga de Campeones  3" tvg-name="M+ Liga de Campeones  3" group-title="Movistar Deportes Playready" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/CHAP2", M+ Liga de Campeones  3.
+#KODIPROP:inputstream.adaptive.license_type=playready
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 7.0) AppleWebKit/537.36
+#KODIPROP:inputstream.adaptive.license_key=6e715eaa90964af2b2735abfeb1372d5:1a00cadc546123072f2a505f88b16d70
+https://03campeones-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+#EXTINF:-1 tvg-id="M+ Deportes" tvg-name="M+ Deportes" group-title="Movistar Deportes Playready" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/CPDEP", M+ Deportes.
+#KODIPROP:inputstream.adaptive.license_type=playready
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 7.0) AppleWebKit/537.36
+#KODIPROP:inputstream.adaptive.license_key=3384d6b1f814435ebbfbb1de7debb73e:5a342a7380c567d2e37fce5237dc87ce
+https://mdeportes-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+#EXTINF:-1 tvg-id="M+ Deportes 2" tvg-name="M+ Deportes 2" group-title="Movistar Deportes Playready" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/ARTHUR", M+ Deportes 2.
+#KODIPROP:inputstream.adaptive.license_type=playready
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 7.0) AppleWebKit/537.36
+#KODIPROP:inputstream.adaptive.license_key=5c12d7a2a67848158780a9364ad9e167:99e0931bf2a8b3c94cb73ee111a95865
+https://2multidep-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+#EXTINF:-1 tvg-id="M+ Deportes 3" tvg-name="M+ Deportes 3" group-title="Movistar Deportes Playready" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/USOP2", M+ Deportes 3.
+#KODIPROP:inputstream.adaptive.license_type=playready
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 7.0) AppleWebKit/537.36
+#KODIPROP:inputstream.adaptive.license_key=77eda2287bfe45a48f8b42d1e428368a:030c6011f3bb9a18d6459faeee0c1935
+https://3multidep-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+#EXTINF:-1 tvg-id="M+ Baloncesto" tvg-name="M+ Baloncesto" group-title="Movistar Deportes Playready" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/MBALCT", M+ Baloncesto.
+#KODIPROP:inputstream.adaptive.license_type=playready
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 7.0) AppleWebKit/537.36
+#KODIPROP:inputstream.adaptive.license_key=7a76c791a61a4187938899a1613c2b4a:ddcb1d04602f9f606fc53b734284da4a
+https://1mbasket-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+#EXTINF:-1 tvg-id="M+ Baloncesto 2" tvg-name="M+ Baloncesto 2" group-title="Movistar Deportes Playready" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/MBALC2", M+ Baloncesto 2.
+#KODIPROP:inputstream.adaptive.license_type=playready
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 7.0) AppleWebKit/537.36
+#KODIPROP:inputstream.adaptive.license_key=b286659277ad4533be3288dfdfbe3c72:382696d43ada9ffbb734771505a37af6
+https://2mbasket-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+#EXTINF:-1 tvg-id="M+ Baloncesto 3" tvg-name="M+ Baloncesto 3" group-title="Movistar Deportes Playready" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmos/MBALC3", M+ Baloncesto 3.
+#KODIPROP:inputstream.adaptive.license_type=playready
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 7.0) AppleWebKit/537.36
+#KODIPROP:inputstream.adaptive.license_key=a0bd458ccc844e5b9d6e042d108af186:2b8e1781bd218aef5b2f477bfc5849c6
+https://3mbasket-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+#EXTINF:-1 tvg-id="M+ Golf" tvg-name="M+ Golf" group-title="Movistar Deportes Playready" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/GOLF%2B", M+ Golf.
+#KODIPROP:inputstream.adaptive.license_type=playready
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 7.0) AppleWebKit/537.36
+#KODIPROP:inputstream.adaptive.license_key=7a4d2824552d49cc87dd97cf73075f59:d69ab2527bb7ab21bc79d6ee724c0e0f
+https://mgolf-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+#EXTINF:-1 tvg-id="M+ Golf 2" tvg-name="M+ Golf 2" group-title="Movistar Deportes Playready" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/GOLF2", M+ Golf 2.
+#KODIPROP:inputstream.adaptive.license_type=playready
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 7.0) AppleWebKit/537.36
+#KODIPROP:inputstream.adaptive.license_key=efd95c59c9c24742baaa0c75d34acc84:32da4f09073d3abc1a1c460b2ea1dccf
+https://2golf-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+#EXTINF:-1 tvg-id="DAZN F1" tvg-name="DAZN F1" group-title="Movistar Deportes Playready" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/MVF1", DAZN F1.
+#KODIPROP:inputstream.adaptive.license_type=playready
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 7.0) AppleWebKit/537.36
+#KODIPROP:inputstream.adaptive.license_key=55e0918f7bb34268803dd66839ee50c8:66325d2c5a48f35c1ff33f0fa12752e5
+https://formula1-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+#EXTINF:-1 tvg-id="DAZN MotoGP" tvg-name="DAZN MotoGP" group-title="Movistar Deportes Playready" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/DAZMOT", DAZN MotoGP.
+#KODIPROP:inputstream.adaptive.license_type=playready
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 7.0) AppleWebKit/537.36
+#KODIPROP:inputstream.adaptive.license_key=19ae8e20e6f54766941c431619483309:c5d14f5c22a735a81a10fc7a468b4310
+https://1motodazn-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+#EXTINF:-1 tvg-id="DAZN 1" tvg-name="DAZN 1" group-title="Movistar Deportes Playready" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/M1SD", DAZN 1.
+#KODIPROP:inputstream.adaptive.license_type=playready
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 7.0) AppleWebKit/537.36
+#KODIPROP:inputstream.adaptive.license_key=86bf3c8ec8aa4d45a3f1407647013fda:db5a9fec801e421f7d8cbf49be8d29eb
+https://01dazn-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+#EXTINF:-1 tvg-id="DAZN 2" tvg-name="DAZN 2" group-title="Movistar Deportes Playready" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/M2SD", DAZN 2
+#KODIPROP:inputstream.adaptive.license_type=playready
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 7.0) AppleWebKit/537.36
+#KODIPROP:inputstream.adaptive.license_key=aeecd27e5c494b9a823897d4a2b348ed:8e930c0c9df63b135f5064337aba09e6
+https://02dazn-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+#EXTINF:-1 tvg-id="DAZN Baloncesto" tvg-name="DAZN Baloncesto" group-title="Movistar Deportes Playready" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/DAZBA", DAZN Baloncesto.
+#KODIPROP:inputstream.adaptive.license_type=playready
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 7.0) AppleWebKit/537.36
+#KODIPROP:inputstream.adaptive.license_key=d240c4cd94044257b090364481157292:0481a29915df7921052d4b5c722c9ed5
+https://1basketdazn-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+#EXTINF:-1 tvg-id="DAZN Baloncesto 2" tvg-name="DAZN Baloncesto 2" group-title="Movistar Deportes Playready" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/DAZB2", DAZN Baloncesto 2.
+#KODIPROP:inputstream.adaptive.license_type=playready
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 7.0) AppleWebKit/537.36
+#KODIPROP:inputstream.adaptive.license_key=ac68c0fba82a405a9f44366edc177308:4894586435706d392d4011025dd15f93
+https://2basketdazn-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+#EXTINF:-1 tvg-id="DAZN Baloncesto 3" tvg-name="DAZN Baloncesto 3" group-title="Movistar Deportes Playready" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/DAZB3", DAZN Baloncesto 3.
+#KODIPROP:inputstream.adaptive.license_type=playready
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 7.0) AppleWebKit/537.36
+#KODIPROP:inputstream.adaptive.license_key=8e0a23c2181e4648ade4589c11253a21:ac941f7c6616e9ecba7e990fe0a41ae8
+https://3basketdazn-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+#EXTINF:-1 tvg-id="Eurosport 1" tvg-name="Eurosport 1" group-title="Movistar Deportes Playready" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/ESP", Eurosport 1.
+#KODIPROP:inputstream.adaptive.license_type=playready
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 7.0) AppleWebKit/537.36
+#KODIPROP:inputstream.adaptive.license_key=91291dd7d563413aa380552802770b7e:e5b509974a5aa2a33c3ad14e53813b99
+https://eurosport1-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+#EXTINF:-1 tvg-id="Eurosport 2" tvg-name="Eurosport 2" group-title="Movistar Deportes Playready" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/ESP2", Eurosport 2.
+#KODIPROP:inputstream.adaptive.license_type=playready
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 7.0) AppleWebKit/537.36
+#KODIPROP:inputstream.adaptive.license_key=fcf660821e864e9e905c8b4614c7107e:8524316c36828c84415eaa58d6d29c8f
+https://eurosport2-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+#EXTINF:-1 tvg-id="GOL" tvg-name="GOL" group-title="Movistar Deportes Playready" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/GOL", GOL.
+#KODIPROP:inputstream.adaptive.license_type=playready
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 7.0) AppleWebKit/537.36
+#KODIPROP:inputstream.adaptive.license_key=c636d155421d4e79931e0da7d4a7d0de:34cb02bab5c771090e39de7aceebe8ad
+https://goltv-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+#EXTINF:-1 tvg-id="Teledeporte" tvg-name="Teledeporte" group-title="Movistar Deportes Playready" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/TDEP", Teledeporte.
+#KODIPROP:inputstream.adaptive.license_type=playready
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 7.0) AppleWebKit/537.36
+#KODIPROP:inputstream.adaptive.license_key=b7a58c5f387d458a9e2c90c591674b9d:3b934f86beb4ea1602b0d58f7c9360c8
+https://teledeporte-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+#EXTINF:-1 tvg-id="Real Madrid TV" tvg-name="Real Madrid TV" group-title="Movistar Deportes Playready" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/REALM", Real Madrid TV.
+#KODIPROP:inputstream.adaptive.license_type=playready
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 7.0) AppleWebKit/537.36
+#KODIPROP:inputstream.adaptive.license_key=35cf2571f986402a8f23ff56e0f9f5d1:29a2e6e127d4467703e143f24972dbdd
+https://realmadrid-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+#EXTINF:-1 tvg-id="M+ LALIGA 3" tvg-name="M+ LALIGA 3" group-title="Movistar Deportes Playready" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/MLIG2", M+ LALIGA 3.
+#KODIPROP:inputstream.adaptive.license_type=playready
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 7.0) AppleWebKit/537.36
+#KODIPROP:inputstream.adaptive.license_key=d608c2aae9924372b1c05de63eed9a06:67fc4b46fd0f4c52d45e2517ea7ab5e9
+https://3liga-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+#EXTINF:-1 tvg-id="M+ LALIGA 4" tvg-name="M+ LALIGA 4" group-title="Movistar Deportes Playready" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/MLIG3", M+ LALIGA 4.
+#KODIPROP:inputstream.adaptive.license_type=playready
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 7.0) AppleWebKit/537.36
+#KODIPROP:inputstream.adaptive.license_key=44fc171647864516bfb252339d96cbb1:672b22384c42e9714e60471062e60115
+https://4liga-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+#EXTINF:-1 tvg-id="LALIGA TV HYPERMOTION 3" tvg-name="LALIGA TV HYPERMOTION 3" group-title="Movistar Deportes Playready" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/MLIGS3", LALIGA TV HYPERMOTION 3.
+#KODIPROP:inputstream.adaptive.license_type=playready
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 7.0) AppleWebKit/537.36
+#KODIPROP:inputstream.adaptive.license_key=ea0f1826a04c4a6dba711d53003df9f9:031b15c3db41bee1672c27a3c55a1c42
+https://3segdiv-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+#EXTINF:-1 tvg-id="M+ Liga de Campeones  4" tvg-name="M+ Liga de Campeones  4" group-title="Movistar Deportes Playready" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/CHAP3", M+ Liga de Campeones  4.
+#KODIPROP:inputstream.adaptive.license_type=playready
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 7.0) AppleWebKit/537.36
+#KODIPROP:inputstream.adaptive.license_key=84e9540b85ae4ebb9b4147b3a91105d8:0a272106490444e23d00e3f77d30aeb0
+https://04campeones-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+#EXTINF:-1 tvg-id="M+ Liga de Campeones 5" tvg-name="M+ Liga de Campeones 5" group-title="Movistar Deportes Playready" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/CHAP4", M+ Liga de Campeones 5.
+#KODIPROP:inputstream.adaptive.license_type=playready
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 7.0) AppleWebKit/537.36
+#KODIPROP:inputstream.adaptive.license_key=3eb5b88a1a1947378a4b88a78a2793a4:5ce1809dca51385b84e6f0b3f2533710
+https://05campeones-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+#EXTINF:-1 tvg-id="M+ Deportes 4" tvg-name="M+ Deportes 4" group-title="Movistar Deportes Playready" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/USOP3", M+ Deportes 4.
+#KODIPROP:inputstream.adaptive.license_type=playready
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 7.0) AppleWebKit/537.36
+#KODIPROP:inputstream.adaptive.license_key=454d01289d5a4161acd30023eb7f241d:10609cfb83c5121bb9164adab5b38eb0
+https://4multidep-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+#EXTINF:-1 tvg-id="M+ Deportes 5" tvg-name="M+ Deportes 5" group-title="Movistar Deportes Playready" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/USOP11", M+ Deportes 5.
+#KODIPROP:inputstream.adaptive.license_type=playready
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 7.0) AppleWebKit/537.36
+#KODIPROP:inputstream.adaptive.license_key=f7c727415b7a46dab1c3c16fa76a59ab:97b0171e3ac4b492dc5def57f8e8f521
+https://5multidep-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+#EXTINF:-1 tvg-id="M+ Deportes 6" tvg-name="M+ Deportes 6" group-title="Movistar Deportes Playready" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/MULTI8", M+ Deportes 6.
+#KODIPROP:inputstream.adaptive.license_type=playready
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 7.0) AppleWebKit/537.36
+#KODIPROP:inputstream.adaptive.license_key=49c2d5b4bfa944ef8671734253c40391:f533c8e5170c30ba32e7a1c8be62857d
+https://6multidep-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+#EXTINF:-1 tvg-id="M+ Deportes 7" tvg-name="M+ Deportes 7" group-title="Movistar Deportes Playready" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/MULTI6", M+ Deportes 7.
+#KODIPROP:inputstream.adaptive.license_type=playready
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 7.0) AppleWebKit/537.36
+#KODIPROP:inputstream.adaptive.license_key=877fc369c6d544c387d71bbd944e9e10:801568108e776f1afa36ee811b46a408
+https://7multidep-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+#EXTINF:-1 tvg-id="M+ Deportes 8" tvg-name="M+ Deportes 8" group-title="Movistar Deportes Playready" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/MULTI9", M+ Deportes 8.
+#KODIPROP:inputstream.adaptive.license_type=playready
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 7.0) AppleWebKit/537.36
+#KODIPROP:inputstream.adaptive.license_key=b2741f5852e04e008bc4b80fcd4c510a:64ea7d76c04f6c67bf290dcb2d4b8f9a
+https://8multidep-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+#EXTINF:-1 tvg-id="DAZN 3" tvg-name="DAZN 3" group-title="Movistar Deportes Playready" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/DAZN3", DAZN 3.
+#KODIPROP:inputstream.adaptive.license_type=playready
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 7.0) AppleWebKit/537.36
+#KODIPROP:inputstream.adaptive.license_key=7524150b70e746a1977e3ed30a7972e3:0e8b2772faf3a9650ad5ee7605a278a0
+https://dazn3-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+#EXTINF:-1 tvg-id="DAZN 4" tvg-name="DAZN 4" group-title="Movistar Deportes Playready" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DPBLAN/sammos/DAZN4", DAZN 4.
+#KODIPROP:inputstream.adaptive.license_type=playready
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; Linux; Tizen 7.0) AppleWebKit/537.36
+#KODIPROP:inputstream.adaptive.license_key=9493bea060764400b35273c4187125a8:408d9109da44481170f75399896b51bb
+https://dazn4-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+#EXTINF:-1 tvg-id="LaLiga TV Bar" tvg-name="LaLiga TV Bar" tvg-logo="https://static.masmediatv.com/channel_logos/gnZg4NkBEYlDEslkFBcBOWsqWFcvHAtA.png" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/dd/DAZN_BoxedLogo_01_RGB.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" group-title="DAZN" catchup-type="default" catchup-source="http://vfpc.gb.vodafone.es/sdash/LIVE$CUP038/2.mpd/Manifest.mpd?start=LIVE&end=END&device=PLAYOUT02&start={utc:Y-m-dTH:M:S}Z&end={utcend:Y-m-dTH:M:S}Z&device=DASH_XDSL_SSP_ENC_LIVE" catchup-days="150",LaLiga TV Bar
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=1fdd37d8ede64c9b943c8752532d2e46:8fc8dc7dc42db2bf93000ce13f4d3a1d
+http://vfpc.gb.vodafone.es/sdash/LIVE$CUP038/2.mpd/Manifest.mpd?start=LIVE&end=END&device=PLAYOUT02
+#EXTINF:-1 tvg-id="DAZN LaLiga" tvg-name="DAZN LaLiga" tvg-logo="https://agiletv-images.s3.eu-west-1.amazonaws.com/channelicons/Logo_DAZN_LALIGA.png" group-title="DAZN" catchup-type="default" catchup-source="https://live.euskaltel.com/__cl/cg:lv-r4/__c/DAZN_LALIGA1/__op/dash-wv/__f/manifest.mpd?device_profile=DASH_TV_WIDEVINE&start_time={utc:Y-m-dTH:M:S}Z&end_time={utcend:Y-m-dTH:M:S}Z",DAZN LaLiga
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=55d6fb98721edb5ba8103a9cf21071d4:4a2158d932e315ffe13f72e44aad457e
+https://live.euskaltel.com/__cl/cg:lv-r4/__c/DAZN_LALIGA1/__op/dash-wv/__f/manifest.mpd
+#EXTINF:-1 tvg-id="DAZN LaLiga" tvg-name="DAZN LaLiga" tvg-shift="+2" group-title="DAZN" ch-number="293" tvg-logo="https://agiletv-images.s3.eu-west-1.amazonaws.com/channelicons/Logo_DAZN_LALIGA.png" catchup-type="default" catchup-source="https://live.euskaltel.com/__cl/cg:lv-r4/__c/DAZN_LALIGA1/__op/default/__f/index.m3u8?startTime=${start}&stopTime=${end}" catchup-days="7",DAZN LaLiga (-2h)
+https://live.euskaltel.com/__cl/cg:lv-r4/__c/DAZN_LALIGA1/__op/delay-default/__f/index.m3u8
+#EXTINF:-1 tvg-id="DAZN LaLiga" tvg-name="DAZN LaLiga" tvg-logo="https://agiletv-images.s3.eu-west-1.amazonaws.com/channelicons/Logo_DAZN_LALIGA.png" group-title="DAZN" catchup-type="default" catchup-source="https://requestrouter3.cdn.agiletv.net/__cl/cg:lv-r4/__c/DAZN_LALIGA1/__op/8fe5c65f81d13f7af6496748b5fb148b/__f/index.m3u8?device_profile=DASH_TV_WIDEVINE&start_time={utc:Y-m-dTH:M:S}Z&end_time={utcend:Y-m-dTH:M:S}Z",DAZN LaLiga (iPhone-VLC)
+https://requestrouter3.cdn.agiletv.net/__cl/cg:lv-r4/__c/DAZN_LALIGA1/__op/8fe5c65f81d13f7af6496748b5fb148b/__f/index.m3u8
+#EXTINF:-1 tvg-id="DAZN LaLiga 2" tvg-name="DAZN LaLiga 2" tvg-logo="https://agiletv-images.s3.eu-west-1.amazonaws.com/channelicons/Default_Image_DAZN_LALIGA_2.png" group-title="DAZN" catchup-type="default" catchup-source="https://live.euskaltel.com/__cl/cg:lv-r4/__c/DAZN_LALIGA2/__op/dash-wv/__f/manifest.mpd?device_profile=DASH_TV_WIDEVINE&start_time={utc:Y-m-dTH:M:S}Z&end_time={utcend:Y-m-dTH:M:S}Z",DAZN LaLiga 2
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=cf743dd9b130fb6d54250d5f90b57965:39e0c1f9938a7114a263bb75e715042b
+https://live.euskaltel.com/__cl/cg:lv-r4/__c/DAZN_LALIGA2/__op/dash-wv/__f/manifest.mpd
+#EXTINF:-1 tvg-id="DAZN LaLiga 2" tvg-name="DAZN LaLiga 2" tvg-shift="+2" group-title="DAZN" ch-number="294" tvg-logo="https://agiletv-images.s3.eu-west-1.amazonaws.com/channelicons/Default_Image_DAZN_LALIGA_2.png" catchup-type="default" catchup-source="https://live.euskaltel.com/__cl/cg:lv-r4/__c/DAZN_LALIGA2/__op/default/__f/index.m3u8?startTime=${start}&stopTime=${end}" catchup-days="7",DAZN LaLiga 2 (-2h)
+https://live.euskaltel.com/__cl/cg:lv-r4/__c/DAZN_LALIGA2/__op/delay-default/__f/index.m3u8
+#EXTINF:-1 tvg-id="DAZN LaLiga 2" tvg-name="DAZN LaLiga 2" tvg-logo="https://agiletv-images.s3.eu-west-1.amazonaws.com/channelicons/Default_Image_DAZN_LALIGA_2.png" group-title="DAZN" catchup-type="default" catchup-source="https://live.euskaltel.com/__cl/cg:lv-r4/__c/DAZN_LALIGA2/__op/8fe5c65f81d13f7af6496748b5fb148b/__f/index.m3u8?device_profile=DASH_TV_WIDEVINE&start_time={utc:Y-m-dTH:M:S}Z&end_time={utcend:Y-m-dTH:M:S}Z",Dazn Liga 2 (iPhone-VLC)
+https://requestrouter3.cdn.agiletv.net/__cl/cg:lv-r4/__c/DAZN_LALIGA2/__op/8fe5c65f81d13f7af6496748b5fb148b/__f/index.m3u8
+#EXTINF:-1 tvg-id="DAZN F1" tvg-name="DAZN F1" tvg-logo="https://vfes-images.ott.kaltura.com/c3ec389b7e954c1685689c8c9934c58f_568X320.png" group-title="DAZN" group-logo="https://rednew.es/wp-content/uploads/2019/11/historia-de-vodafone-1000x675.jpg" catchup-type="default" catchup-source="http://vfpc.gb.vodafone.es/sdash/LIVE$CUP024/2.mpd/Manifest.mpd?device_profile=DASH_XDSL_SSP_ENC_LIVE&start={utc:Y-m-dTH:M:S}Z&end={utcend:Y-m-dTH:M:S}Z&device=DASH_XDSL_SSP_ENC_LIVE" catchup-days="150",DAZN-F1 Bar
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=123f2549e70347ffb84a8f1152663c5a:58db92b0d88695f399c324f4ffbecede
+http://vfpc.gb.vodafone.es/sdash/LIVE$CUP024/2.mpd/Manifest.mpd?start=LIVE&end=END&device=DASH_XDSL_SSP_ENC_LIVE
+#EXTINF:-1 tvg-id="DAZN MotoGP" tvg-name="DAZN MotoGP" tvg-logo="https://vfes-images.ott.kaltura.com/b1952ce066524fc28e3c6e5a3eb63283_568X320.png" group-title="DAZN" group-logo="https://rednew.es/wp-content/uploads/2019/11/historia-de-vodafone-1000x675.jpg" catchup-type="default" catchup-source="http://vfpc.gb.vodafone.es/sdash/LIVE$CUP025/2.mpd/Manifest.mpd?device_profile=DASH_XDSL_SSP_ENC_LIVE&start={utc:Y-m-dTH:M:S}Z&end={utcend:Y-m-dTH:M:S}Z&device=DASH_XDSL_SSP_ENC_LIVE" catchup-days="150",DAZN-MotoGP
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=cd59612844fa44cab2be6255cb2e99fb:76a5d41d082671f4c56f35b0d92ffd9b
+http://vfpc.gb.vodafone.es/sdash/LIVE$CUP025/2.mpd/Manifest.mpd?start=LIVE&end=END&device=DASH_XDSL_SSP_ENC_LIVE
+#EXTINF:-1 tvg-id="DAZN 2" tvg-name="DAZN 2" tvg-logo="https://vfes-images.ott.kaltura.com/d75a93489a744f0fb6518931dbde514c_568X320.png" group-title="DAZN" group-logo="https://rednew.es/wp-content/uploads/2019/11/historia-de-vodafone-1000x675.jpg" catchup-type="default" catchup-source="http://vfpc.gb.vodafone.es/sdash/LIVE$CUP037/2.mpd/Manifest.mpd?device_profile=DASH_XDSL_SSP_ENC_LIVE&start={utc:Y-m-dTH:M:S}Z&end={utcend:Y-m-dTH:M:S}Z&device=DASH_XDSL_SSP_ENC_LIVE" catchup-days="150",DAZN-2 BAR
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=c3e4b65383e74e269002142477a6f962:916a78b07081f6bfaa3ac71868271ccf
+http://vfpc.gb.vodafone.es/sdash/LIVE$CUP037/2.mpd/Manifest.mpd?start=LIVE&end=END&device=DASH_XDSL_SSP_ENC_LIVE
+#EXTINF:-1 tvg-id="DE | DAZN FAST" tvg-name="DAZN Fast" tvg-logo="https://image.discovery.indazn.com/ca/v2/ca/image?id=1453384261487_image-header_pDach_1690558366000&quality=70" group-title="DAZN",DAZN Fast
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=8bcec6b31cc9edcb6768ab26548e22c3:e3c5b07328894c33734a4de6ae55a87f
+https://ac-003.live.p7s1video.net/63f8995e/t_003/dazn-fast-hd/cenc-default.mpd
+#EXTINF:-1 tvg-id="DE | DAZN COMBAT" tvg-logo="" group-title="DAZN",DAZN COMBAT
+https://dazn-combat-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-dazn-combat-rakuten/CDN/master.m3u8
+#EXTINF:-1 tvg-logo="https://image.discovery.indazn.com/eu/v3/eu/none/q994m1myq9ps1dyhicv16xn9m_image-header_pEs_1723118324000/fill/none/top/none/85/334/187/webp/image" group-title="DAZN HLS",DAZN LALIGA
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#EXTVLCOPT:http-user-agent=AppleCoreMedia
+#KODIPROP:inputstream.adaptive.license_type=fairplay
+#KODIPROP:inputstream.adaptive.license_key=b920a58b15d65ab9a27316e85c747138:ec59ac08a32fcec4f8c075ca221ce22a
+https://dct-ac-live.cdn.indazn.com/hls/dazn-linear-224/stream.m3u8?p=tv
+#EXTINF:-1 tvg-logo="https://image.discovery.indazn.com/eu/v3/eu/none/g4xuuh9i2y2b13yamobxm8men_image-header_pEs_1723035920000/fill/none/top/none/85/334/187/webp/image" group-logo="https://queensberry.co.uk/cdn/shop/files/DAZN_2_1_f22e8300-8d87-46ff-805a-a06a9ea6c7fc.png" group-title="DAZN HLS",DAZN 1
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#EXTVLCOPT:http-user-agent=AppleCoreMedia
+#KODIPROP:inputstream.adaptive.license_type=fairplay
+#KODIPROP:inputstream.adaptive.license_key=a55a7dfd59cb534992d19aa8e66e0ab9:c10a80c5e369338af6819bd9bd77399e
+https://dct-ac-live.cdn.indazn.com/hls/dazn-linear-218/stream.m3u8?p=tv
+#EXTINF:-1 tvg-logo="https://image.discovery.indazn.com/eu/v3/eu/none/7kz6de1zs0wq13yx0rdsszp4t_image-header_pEs_1723118632000/fill/none/top/none/85/334/187/webp/image" group-title="DAZN HLS",DAZN 2
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#EXTVLCOPT:http-user-agent=AppleCoreMedia
+#KODIPROP:inputstream.adaptive.license_type=fairplay
+#KODIPROP:inputstream.adaptive.license_key=77f46b0cecfa5d3e930b6b679899372b:30152efcbbfb69f661c8432dcb3da165
+https://dcs-ac-live.cdn.indazn.com/hls/dazn-linear-219/stream.m3u8?p=tv
+#EXTINF:-1 tvg-logo="https://image.discovery.indazn.com/eu/v3/eu/none/ng4ei1s4tvvk182ndxjeaj08p_image-header_pEs_1723117975000/fill/none/top/none/85/334/187/webp/image" group-title="DAZN HLS",DAZN F1
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#EXTVLCOPT:http-user-agent=AppleCoreMedia
+#KODIPROP:inputstream.adaptive.license_type=fairplay
+#KODIPROP:inputstream.adaptive.license_key=703c762f6845501aa67d5260aeb33585:62a0e03b280bc0092283558510a3f6b4
+https://dcs-fs-live-dazn-cdn.dazn.com/hls/dazn-linear-201/stream.m3u8?p=tv
+#EXTINF:-1 tvg-logo="https://image.discovery.indazn.com/eu/v3/eu/none/1o8qrrfzjsf0r1gh6jmd74rbi2_image-header_pEs_1704473541000/fill/none/top/none/85/334/187/webp/image" group-title="DAZN HLS",HYPERMOTION
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#EXTVLCOPT:http-user-agent=AppleCoreMedia
+#KODIPROP:inputstream.adaptive.license_type=fairplay
+#KODIPROP:inputstream.adaptive.license_key=51f285cf1297595b9b4203f231bf676c:4855f089fdfa4a733e9ee47fe9bee399
+https://dcs-fs-live-dazn-cdn.dazn.com/hls/dazn-linear-221/stream.m3u8?p=tv
+#EXTINF:-1 tvg-logo="https://image.discovery.indazn.com/eu/v3/eu/none/1kaqhtrr0kcl11563aff0431p8_image-header_pEs_1661945507000/fill/none/top/none/85/334/187/webp/image" group-title="DAZN HLS",Eurosport 1
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#EXTVLCOPT:http-user-agent=AppleCoreMedia
+#KODIPROP:inputstream.adaptive.license_type=fairplay
+#KODIPROP:inputstream.adaptive.license_key=c1adb1748b73559d9c3641d200f29ad1:6dbc885222db0ec39f969ff9f70af4a6
+https://dct-ac-live.cdn.indazn.com/hls/dazn-linear-213/stream.m3u8?p=tv
+#EXTINF:-1 tvg-logo="https://image.discovery.indazn.com/eu/v3/eu/none/1ga4f7hq0t8lu19ptfdbnne7v0_image-header_pEs_1661945507000/fill/none/top/none/85/334/187/webp/image" group-title="DAZN HLS",Eurosport 2
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#EXTVLCOPT:http-user-agent=AppleCoreMedia
+#KODIPROP:inputstream.adaptive.license_type=fairplay
+#KODIPROP:inputstream.adaptive.license_key=2318d90a05375833a1168f315dd18b07:808154091db21ad932fbbc3bce646c0e
+https://dct-ac-live.cdn.indazn.com/hls/dazn-linear-214/stream.m3u8?p=tv
+#EXTINF:-1 tvg-logo="https://image.discovery.indazn.com/eu/v3/eu/none/11cfwz95fsl161bmgx3yuk3z2e_image-header_pEs_1711624423000/fill/none/top/none/85/334/187/webp/image" group-title="DAZN HLS",NFL Network
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#EXTVLCOPT:http-user-agent=AppleCoreMedia
+#KODIPROP:inputstream.adaptive.license_type=fairplay
+#KODIPROP:inputstream.adaptive.license_key=d91b5dc41ef85a25883ca47efb3c6641:5fa7e0ff1e379a83e44005917e3af5f2
+https://dct-ac-live.cdn.indazn.com/hls/dazn-linear-205/stream.m3u8?p=tv
+#EXTINF:-1 tvg-logo="https://image.discovery.indazn.com/eu/v3/eu/none/1uwq82jpc6ai618kxcuq03qfjp_image-header_pEs_1733825595000/fill/none/top/none/85/334/187/webp/image" group-title="DAZN HLS",Rally TV
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#EXTVLCOPT:http-user-agent=AppleCoreMedia
+#KODIPROP:inputstream.adaptive.license_type=fairplay
+#KODIPROP:inputstream.adaptive.license_key=1fdaf490829b5a0e96cd54012a00e3e9:b5ed8b50db846bc0609734146eef797b
+https://dct-ac-live.cdn.indazn.com/hls/dazn-linear-220/stream.m3u8?p=tv
+#EXTINF:-1 tvg-logo="https://image.discovery.indazn.com/eu/v3/eu/none/1drhnrh91tkv1fwzqxaj1tbrc_image-header_pEs_1723124640000/fill/none/top/none/85/334/187/webp/image" group-title="DAZN HLS",Red Bull TV
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#EXTVLCOPT:http-user-agent=AppleCoreMedia
+#KODIPROP:inputstream.adaptive.license_type=fairplay
+#KODIPROP:inputstream.adaptive.license_key=5912d48e2b915caf9ae5ab0c3df9aae1:7b8a244c697735202591656b052eafba
+https://dct-ac-live.cdn.indazn.com/hls/dazn-linear-217/stream.m3u8?p=tv
+#EXTINF:-1 tvg-logo="https://image.discovery.indazn.com/eu/v4/eu/none/1ih4or13ou3x41uwy4lhaa2mtf_image-header_pEs_1778755577000/fill/center/center/none/80/1600/900/webp/image" group-title="DAZN HLS",1 FEDERACION
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#EXTVLCOPT:http-user-agent=AppleCoreMedia
+#KODIPROP:inputstream.adaptive.license_type=fairplay
+#KODIPROP:inputstream.adaptive.license_key=8ab47741930c476780515f9a00decb0a:7ab4b9ae5a48aa526e511a913b832769
+https://dcj-ak-livedazn.akamaized.net/hls/dazn-linear-542/stream.m3u8?p=tv
+#EXTINF:-1 tvg-logo="https://image.discovery.indazn.com/eu/v3/eu/none/g4xuuh9i2y2b13yamobxm8men_image-header_pEs_1723035920000/fill/none/top/none/85/334/187/webp/image" group-title="DAZN HLS",DAZN 1 DE
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#EXTVLCOPT:http-user-agent=AppleCoreMedia
+#KODIPROP:inputstream.adaptive.license_type=fairplay
+#KODIPROP:inputstream.adaptive.license_key=724c0979827650658dcd06df41f9c18d:e95737ed07c9e6428bb33b85986fef27
+https://dct-ac-live.cdn.indazn.com/hls/dazn-linear-202/stream.m3u8?p=tv
+#EXTINF:-1 tvg-logo="https://image.discovery.indazn.com/eu/v3/eu/none/7kz6de1zs0wq13yx0rdsszp4t_image-header_pEs_1723118632000/fill/none/top/none/85/334/187/webp/image" group-title="DAZN HLS",DAZN 2 DE
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#EXTVLCOPT:http-user-agent=AppleCoreMedia
+#KODIPROP:inputstream.adaptive.license_type=fairplay
+#KODIPROP:inputstream.adaptive.license_key=1739545b9be8552db3a42b0482d60482:9c63cdd24f1f8c420d0ac89a04a4524c
+https://dct-ac-live.cdn.indazn.com/hls/dazn-linear-203/stream.m3u8?p=tv
+#EXTINF:-1 tvg-logo="https://image.discovery.indazn.com/eu/v3/eu/none/15j00hgsf1ioo17d1fl8wc69jb_image-header_pRow_1730196750000/fill/none/top/none/85/334/187/webp/image" group-title="DAZN HLS",DAZN 1 PT
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#EXTVLCOPT:http-user-agent=AppleCoreMedia
+#KODIPROP:inputstream.adaptive.license_type=fairplay
+#KODIPROP:inputstream.adaptive.license_key=1da827896a8757a8b30b23f452b65b75:c676fa78dc5151b8a136f991409ca755
+https://dct-ac-live.cdn.indazn.com/hls/dazn-linear-234/stream.m3u8?p=tv
+#EXTINF:-1 tvg-logo="https://image.discovery.indazn.com/eu/v3/eu/none/yhoot1zy31gt13i1wkgl4cvxw_image-header_pRow_1730196778000/fill/none/top/none/85/334/187/webp/image" group-title="DAZN HLS",DAZN 2 PT
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#EXTVLCOPT:http-user-agent=AppleCoreMedia
+#KODIPROP:inputstream.adaptive.license_type=fairplay
+#KODIPROP:inputstream.adaptive.license_key=a193794bf1395e04a64f0cdcb48c0bd6:b1d3a81d3c8003a43cc97b9876654f09
+https://dct-ac-live.cdn.indazn.com/hls/dazn-linear-235/stream.m3u8?p=tv
+#EXTINF:-1 tvg-logo="https://image.discovery.indazn.com/eu/v3/eu/none/mbe2u8k3c1yl1atl7p40rb76l_image-header_pRow_1730196810000/fill/none/top/none/85/334/187/webp/image" group-title="DAZN HLS",DAZN 3 PT
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#EXTVLCOPT:http-user-agent=AppleCoreMedia
+#KODIPROP:inputstream.adaptive.license_type=fairplay
+#KODIPROP:inputstream.adaptive.license_key=3fca0ad3536d5480bc4c4d2f8fb3f96f:8d55aea55cdbd8e9dcedbbfd235f613e
+https://dct-ac-live.cdn.indazn.com/hls/dazn-linear-236/stream.m3u8?p=tv
+#EXTINF:-1 tvg-logo="https://image.discovery.indazn.com/eu/v3/eu/none/4wp5kczgbvi71dbl6rfj1pmyh_image-header_pRow_1730196843000/fill/none/top/none/85/334/187/webp/image" group-title="DAZN HLS",DAZN 4 PT
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#EXTVLCOPT:http-user-agent=AppleCoreMedia
+#KODIPROP:inputstream.adaptive.license_type=fairplay
+#KODIPROP:inputstream.adaptive.license_key=58d6fc271b9a5907a7fc45a8f5d7cfb5:e1ac6cf2c20cf7119233447e21de3da1
+https://dct-ac-live.cdn.indazn.com/hls/dazn-linear-237/stream.m3u8?p=tv
+#EXTINF:-1 tvg-logo="https://image.discovery.indazn.com/eu/v3/eu/none/1anwtxog0d0h51nubkd9lacqnu_image-header_pRow_1730196870000/fill/none/top/none/85/334/187/webp/image" group-title="DAZN HLS",DAZN 5 PT
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#EXTVLCOPT:http-user-agent=AppleCoreMedia
+#KODIPROP:inputstream.adaptive.license_type=fairplay
+#KODIPROP:inputstream.adaptive.license_key=8d77a85547f159f184fb4ec5005100b8:dcfdfbbc28e8d175103a2cab65365538
+https://dct-ac-live.cdn.indazn.com/hls/dazn-linear-238/stream.m3u8?p=tv
+#EXTINF:-1 tvg-logo="https://image.discovery.indazn.com/eu/v3/linear-channel/none/Logo_LTV_Eurosport_1/contain/center/center/none/85/334/187/webp/image" group-title="DAZN HLS",Eurosport 1 IT
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#EXTVLCOPT:http-user-agent=AppleCoreMedia
+#KODIPROP:inputstream.adaptive.license_type=fairplay
+#KODIPROP:inputstream.adaptive.license_key=5b95fea44d1458128174961a2f43244c:8eac54008e5cb7e3751156ad53ca5625
+https://dct-ac-live.cdn.indazn.com/hls/dazn-linear-211/stream.m3u8?p=tv
+#EXTINF:-1 tvg-logo="https://image.discovery.indazn.com/eu/v3/linear-channel/none/Logo_LTV_Eurosport_2/contain/center/center/none/85/334/187/webp/image" group-title="DAZN HLS",Eurosport 2 IT
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#EXTVLCOPT:http-user-agent=AppleCoreMedia
+#KODIPROP:inputstream.adaptive.license_type=fairplay
+#KODIPROP:inputstream.adaptive.license_key=316b4d8767e45e64ad8ba429dca07518:ae0f31d94668346ca4981930fb8ddfc7
+https://dct-ac-live.cdn.indazn.com/hls/dazn-linear-212/stream.m3u8?p=tv
+#EXTINF:-1 tvg-logo="https://image.discovery.indazn.com/eu/v3/linear-channel/none/Logo_LTV_Eurosport_3/contain/center/center/none/85/334/187/webp/image" group-title="DAZN HLS",Eurosport 3 IT
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#EXTVLCOPT:http-user-agent=AppleCoreMedia
+#KODIPROP:inputstream.adaptive.license_type=fairplay
+#KODIPROP:inputstream.adaptive.license_key=ea97375d4da251259b0fdf59d49209bc:cf02db0cd045fc07febc4a65de0b5ec4
+https://dct-ac-live.cdn.indazn.com/hls/dazn-linear-231/stream.m3u8?p=tv
+#EXTINF:-1 tvg-logo="https://image.discovery.indazn.com/eu/v3/linear-channel/none/Logo_LTV_Eurosport_4/contain/center/center/none/85/334/187/webp/image" group-title="DAZN HLS",Eurosport 4 IT
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#EXTVLCOPT:http-user-agent=AppleCoreMedia
+#KODIPROP:inputstream.adaptive.license_type=fairplay
+#KODIPROP:inputstream.adaptive.license_key=d3d146e98d15516cafadf9eb3403dc26:26a6690fbed68ef1de6fa188dccdd144
+https://dct-ac-live.cdn.indazn.com/hls/dazn-linear-232/stream.m3u8?p=tv
+#EXTINF:-1 tvg-logo="https://image.discovery.indazn.com/eu/v3/linear-channel/none/Logo_LTV_Eurosport_5/contain/center/center/none/85/334/187/webp/image" group-title="DAZN HLS",Eurosport 5 IT
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#EXTVLCOPT:http-user-agent=AppleCoreMedia
+#KODIPROP:inputstream.adaptive.license_type=fairplay
+#KODIPROP:inputstream.adaptive.license_key=54af840917185951979f2c7063f820e3:3ecf8a29acdcd597559c89dcc5c7d689
+https://dct-ac-live.cdn.indazn.com/hls/dazn-linear-233/stream.m3u8?p=tv
+#EXTINF:-1 tvg-logo="https://image.discovery.indazn.com/eu/v3/linear-channel/none/Logo_LTV_Eurosport_6/contain/center/center/none/85/334/187/webp/image" group-title="DAZN HLS",Eurosport 6 IT
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#EXTVLCOPT:http-user-agent=AppleCoreMedia
+#KODIPROP:inputstream.adaptive.license_type=fairplay
+#KODIPROP:inputstream.adaptive.license_key=f7299fc3eeec54e786c1c2e143c04585:1b2731ac7c25ecd07b5c3676d16f1532
+https://dct-ac-live.cdn.indazn.com/hls/dazn-linear-239/stream.m3u8?p=tv
